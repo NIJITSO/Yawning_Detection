@@ -1,0 +1,16 @@
+- [x] Install dependencies (mediapipe, opencv-python, pytorch, seaborn, etc.)
+- [x] Check GPU availability (CUDA status)
+- [x] Write features extraction script (`extract_features.py`)
+  - [x] Implement landmarks extraction with MediaPipe
+  - [x] Compute EAR and MAR metrics
+  - [x] Save metrics per frame/video to disk
+- [x] Write model training script (`train_model.py`)
+  - [x] Load extracted EAR/MAR features
+  - [x] Construct windowed samples (rolling windows)
+  - [x] Build a GPU-accelerated model (e.g. PyTorch LSTM / 1D-CNN or XGBoost-GPU)
+  - [x] Train and save the model
+- [x] Write real-time detector script (`realtime_detector.py`)
+  - [x] Webcam video capture
+  - [x] Compute real-time EAR/MAR
+  - [x] Run inference using the trained model
+  - [x] Implement alert system (sound, visual warning)
