@@ -3,6 +3,12 @@ Dash/
 Mirror/
 *.avi
 
+# Training features, trained models, and landmark tasks
+extracted_features.csv
+yawn_detector.joblib
+face_landmarker.task
+
+
 # Python cache and environments
 __pycache__/
 *.py[cod]
