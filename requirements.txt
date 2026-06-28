@@ -1,0 +1,10 @@
+gradio>=4.0.0
+mediapipe
+xgboost
+scikit-learn
+joblib
+opencv-python-headless
+pandas
+numpy
+matplotlib
+seaborn
