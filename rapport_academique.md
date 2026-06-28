@@ -78,13 +78,9 @@ Pour ce projet, nous utilisons le dataset public **YawDD (Yawning Detection Data
   3. **Yawning** : Le sujet bâille de manière naturelle ou forcée (classe `2`).
 - Les vidéos sont encodées au format AVI, avec une résolution de $640 \times 480$ pixels à une fréquence de 30 images par seconde.
 
-```mermaid
-graph TD
-    A[Vidéos YawDD Mirror] --> B[Sujets Hommes 164 vidéos]
-    A --> C[Sujets Femmes 155 vidéos]
-    B --> D[Normal / Talking / Yawning]
-    C --> E[Normal / Talking / Yawning]
-```
+Le diagramme ci-dessous illustre la répartition finale des 319 vidéos du dataset YawDD par genre et par classe d'action :
+
+![Répartition des vidéos YawDD](C:/Users/BADR/Desktop/Yawning%20Detection/visualizations/0_yawdd_dataset_distribution.png)
 
 #### 1.3 Nettoyage des données
 Le script d'extraction [extract_features.py](file:///c:/Users/BADR/Desktop/Yawning%20Detection/extract_features.py) traite l'ensemble des 222 954 frames issues des 319 vidéos.
